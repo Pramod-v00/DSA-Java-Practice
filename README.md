@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1898-maximum-number-of-removable-characters](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/1898-maximum-number-of-removable-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/2000-reverse-prefix-of-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,12 +66,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1759-count-number-of-homogenous-substrings](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/1759-count-number-of-homogenous-substrings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/0043-multiply-strings) |
 | [0657-robot-return-to-origin](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/0657-robot-return-to-origin) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
