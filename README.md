@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0556-next-greater-element-iii](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/0556-next-greater-element-iii) |
 | [1573-number-of-ways-to-split-a-string](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/1573-number-of-ways-to-split-a-string) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/1759-count-number-of-homogenous-substrings) |
+| [3360-stone-removal-game](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3894-traffic-signal-color) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/0043-multiply-strings) |
 | [0657-robot-return-to-origin](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/0657-robot-return-to-origin) |
+| [3360-stone-removal-game](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/Pramod-v00/DSA-Java-Practice/tree/master/3894-traffic-signal-color) |
 ## Greedy
